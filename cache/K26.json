@@ -1,4 +1,4 @@
-{"meta":{"close": "2027-01-31", "fetched": "2026-12-05T03:39Z", "last": 0.02, "oi": 889432.19, "open": "2025-07-14", "result": "open", "rules": "If there are two consecutive quarters of negative GDP growth in 2025 or 2026, according to the Bureau of Economic Analysis, then the market resolves to Yes.", "url": "https://kalshi.com/markets/kxrecssnber", "volume": 4739809.94},
+{"meta":{"close": "2027-01-31", "fetched": "2026-12-06T03:15Z", "last": 0.03, "oi": 889764.59, "open": "2025-07-14", "result": "open", "rules": "If there are two consecutive quarters of negative GDP growth in 2025 or 2026, according to the Bureau of Economic Analysis, then the market resolves to Yes.", "url": "https://kalshi.com/markets/kxrecssnber", "volume": 4750628.06},
 "rows":[
 ["2025-07-14", 0.42],
 ["2025-07-15", 0.42],
@@ -470,5 +470,6 @@
 ["2026-12-01", 0.02],
 ["2026-12-02", 0.02],
 ["2026-12-03", 0.02],
-["2026-12-04", 0.02]
+["2026-12-04", 0.02],
+["2026-12-05", 0.02]
 ]}
