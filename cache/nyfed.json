@@ -1,4 +1,4 @@
-{"meta":{"fetched": "2026-12-07T03:30Z", "source": "https://www.newyorkfed.org/medialibrary/media/research/capital_markets/allmonth.xls"},
+{"meta":{"fetched": "2026-12-08T07:43Z", "source": "https://www.newyorkfed.org/medialibrary/media/research/capital_markets/allmonth.xls"},
 "rows":[
 ["2020-01-31", 0.252037, 0.2129],
 ["2020-02-28", 0.307301, -0.0471],
@@ -81,5 +81,6 @@
 ["2026-07-31", 0.151874, 0.7822],
 ["2026-08-31", 0.138825, 0.8725],
 ["2026-09-30", 0.127587, 0.9551],
-["2026-10-31", 0.124158, 0.9813]
+["2026-10-31", 0.124158, 0.9813],
+["2026-11-30", 0.156895, 0.7488]
 ]}
