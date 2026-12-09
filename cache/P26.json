@@ -1,4 +1,4 @@
-{"meta":{"close": "2027-01-31", "fetched": "2026-12-08T07:43Z", "last": 0.0195, "oi": null, "open": "2025-09-29", "result": "open", "rules": "This market will resolve to \u201cYes\u201d if either of the following conditions is met:\n\n1.  The seasonally adjusted annualized percent change in quarterly U.S. real GDP from the previous quarter is less than 0.0 for two consecutive quarters between Q2 2025 and Q4 2026 (inclusive), as reported by the Bureau of Economic Analysis (BEA). \n\n2.  The National Bureau of Economic Research (NBER) publicly announces that a recession has occurred in the United States, at any point during 2025 or 2026, with the announcement made by the time the BEA releases the advance estimate for Q4 2026.", "url": "https://polymarket.com/event/us-recession-by-end-of-2026", "volume": 2617932.7430380005},
+{"meta":{"close": "2027-01-31", "fetched": "2026-12-09T06:46Z", "last": 0.0205, "oi": null, "open": "2025-09-29", "result": "open", "rules": "This market will resolve to \u201cYes\u201d if either of the following conditions is met:\n\n1.  The seasonally adjusted annualized percent change in quarterly U.S. real GDP from the previous quarter is less than 0.0 for two consecutive quarters between Q2 2025 and Q4 2026 (inclusive), as reported by the Bureau of Economic Analysis (BEA). \n\n2.  The National Bureau of Economic Research (NBER) publicly announces that a recession has occurred in the United States, at any point during 2025 or 2026, with the announcement made by the time the BEA releases the advance estimate for Q4 2026.", "url": "https://polymarket.com/event/us-recession-by-end-of-2026", "volume": 2619119.4930380005},
 "rows":[
 ["2025-09-29", 0.44],
 ["2025-09-30", 0.465],
@@ -398,5 +398,6 @@
 ["2026-12-05", 0.026],
 ["2026-12-06", 0.025],
 ["2026-12-07", 0.0195],
-["2026-12-08", 0.0195]
+["2026-12-08", 0.0195],
+["2026-12-09", 0.0205]
 ]}
